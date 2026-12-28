@@ -1,0 +1,33 @@
+h1, h2 {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 48px;
+    color: gray;
+}
+
+h2 {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 36px;
+    color: gray;
+}
+
+h3 {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 24px;
+    color: gray;
+}
+
+body {
+    /* margin: 20px; */
+    /*
+    margin-left: 75px;
+    margin-right: 75px;
+    */
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: #1d1f21;
+	color: white;
+}
+
+#disclaimer {
+    color: red;
+}
