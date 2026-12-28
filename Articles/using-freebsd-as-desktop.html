@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My experience using FreeBSD as a desktop OS in 2026</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div align="center">
+        <h1>My experience using FreeBSD as a desktop operating system in 2026</h1>
+        <p>By GhostsAreHaunted</p>
+        <a href="../index.html">Home page</a>
+        <hr>
+        <img src="../Article Images/freebsd_linux_gnulectures_youtube.jpg" height="250">
+        <hr>
+    </div>
+    <p>Most people, when thinking about different operating systems think about the same ones. Windows, Mac, and Linux. Linux is usually looked at as a more-difficult-to-learn alternative to Windows. However, many people seem to forget about BSD, and the true significance it has had on technology as a whole. BSD’s main distribution is known as FreeBSD. FreeBSD, typically being used as a server OS, has a few quirks that make it different from something like Linux, for example. As someone who really enjoys experimenting with different operating systems, I decided to take the plunge and install FreeBSD to try it out for myself.</p>
+    <p>Let’s start off with the positives. To begin, FreeBSD is not simply just the kernel, unlike Linux. FreeBSD is shipped as a full operating system instead. Despite this, many distributions exist out there that are based off of FreeBSD, for example, NomadBSD and GhostBSD.</p>
+    <p>Second, FreeBSD uses the BSD license instead of the GNU license. Essentially, Linux uses a copyleft philosophy, where any changes made need to be published for the sake of open-source software. BSD, on the other hand, allows anyone to edit the kernel or other parts of it and use it anywhere, without publishing changes. This is why many operating systems, such as macOS and the PlayStation 4 and PlayStation 5 operating systems use BSD-based kernels.</p>
+    <p>Third, FreeBSD is a very stable operating system. You most likely won’t face any issues with packages randomly breaking because of an update, unlike other rolling-release operating systems, for example. The package manager is also great, with a similar system to that of Gentoo, where packages display messages after installation. This helps the user gather information in case they run into a problem or bug.</p>
+    <p>Finally, there are a few little things that I saw myself appreciating with FreeBSD. For example, the TTY environment that is given is scaled a lot better than that of standard Linux distributions. This made the text easier to read, as well as look better overall. I also liked how there are no beep noises from the main motherboard’s piezo speaker. With many Linux distributions (ex. Debian and Arch Linux), backspacing too far in a TTY, or booting the live ISO result in a loud beep noise coming from your motherboard’s BIOS speaker. I also like the installer. It is fairly simple, and isn’t convoluted. It functions similarly to that of Debian’s non-graphical installer. It does take a long time, however, if you select other distribution sets during the install. I strongly recommend choosing the ports set when installing FreeBSD. Not doing this will result in not being able to install many packages. I also really like the security options that FreeBSD gives you. You can encrypt disks, encrypt swap, use jails to isolate processes, and make it so that unprivileged users can’t view kernel debug information.</p>
+    <p>Now, we get into the negative side of things. One major issue I saw with FreeBSD is that my main user account was not able to access KDE, or make any files in the home directory whatsoever due to permission issues. Also, to use something such as sudo or doas, you need to install their respective packages. I used doas for this installation. In order to fix the permission issues, I entered the following command: “doas chown -R username:$(id -gn username) /home/username”. Replace “username” with your home user, if you face the same issue. After using this command, I was able to make files in my home directory, and get into KDE Plasma, my desktop environment of choice.</p>
+    <p>Another issue I faced was with video drivers. As someone who learned from experience, do NOT install the “xf86-video-intel” driver if you need a driver for Intel graphics. Please use the “drm-kmod” package instead. Using the wrong package resulted in worse graphics acceleration, with desktop effects being completely gone. I also noticed that moving windows around was extremely laggy as well. NVIDIA doesn’t get much better. If you have an older GPU, you would need to install the specific package (“nvidia-driver-580” for Maxwell cards, etc.), and risk worse battery life overall, as NVIDIA Optimus and GPU switching is not in a great spot with FreeBSD as of now.</p>
+    <p>The final issue I had was very slow Wi-Fi speeds. As of 2026, Wi-Fi is still being worked on by the FreeBSD team, and is currently bottlenecked to just Wi-Fi 5 speeds as of right now. Websites like YouTube and Reddit load quickly, but sites like GitHub took a very long time to load.</p>
+    <p>Overall, my experience with FreeBSD was a mixed bag. On one hand, I liked things like the package manager, the security, and the little things mentioned earlier, like a better-looking TTY environment, and no motherboard speaker beep noises. However, I had issues with things such as video drivers, and internet. I recommend using FreeBSD for servers or content delivery networks. With that being said, there is still a lot of work that needs to be done as far as making FreeBSD a desktop operating system is concerned.</p>
+    <hr>
+    <p>Image Source: <a href="https://hackaday.com/wp-content/uploads/2025/06/freebsd_linux_gnulectures_youtube.jpg?w=800">Click here</a></p>
+</body>
+</html>
